@@ -1,6 +1,6 @@
 # Economic Inactivity Dashboard
 
-This repository contains the dashboard which gives insights into economic inactivity over time. It is also hosted online through this [link](https://economic-inactivity-uk-2a720dbd86e4.herokuapp.com/)
+This repository contains the dashboard which gives insights into economic inactivity over time. It is also hosted online through this [link](https://economic-inactivity-uk-2a720dbd86e4.herokuapp.com/). Note this was deployed on Heroku but it was taken down due to costs.
 
 ## directory structure
 - `.github/`: contains workflows for automated unit testing.
@@ -20,6 +20,3 @@ If you would like to run this code locally, follow the steps below:
 
 ## running test
 This code base has a 100% unit test coverage (except the main.py file). To run the unit tests use the command `pytest -vv -s --cov=src` which would provide a coverage report as well as an extensive log as to the potential passing/failing tests.
-
-## future work
-Currently, this is run locally, however, wouldn't it be nice to deploy this remotely so anyone can access it? There are numerous ways to go about this such as using one of the cloud providers or using a simpler solution such as Heroku?
